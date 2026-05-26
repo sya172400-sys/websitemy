@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SEA AUTOMATION | WhatsApp AI Automation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#07111f;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(7,17,31,0.95);
+
+-webkit-backdrop-filter: blur(10px);
+backdrop-filter: blur(10px);
+
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00A8FF;
+letter-spacing:1px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:15px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00A8FF;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#00A8FF;
+}
+
+.hero p{
+max-width:850px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.hero-buttons{
+margin-top:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00A8FF;
+color:white;
+text-decoration:none;
+border-radius:10px;
+margin:10px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 25px #00A8FF;
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid #00A8FF;
+}
+
+section{
+padding:120px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:60px;
+color:#00A8FF;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#0f172a;
+padding:35px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.05);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#00A8FF;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:22px;
+}
+
+.card p{
+color:#cbd5e1;
+line-height:1.8;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.step{
+background:#0f172a;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.number{
+font-size:40px;
+font-weight:bold;
+color:#00A8FF;
+margin-bottom:15px;
+}
+
+.about{
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.about p{
+font-size:18px;
+line-height:1.9;
+color:#cbd5e1;
+}
+
+.founder{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.founder img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #00A8FF;
+margin-bottom:25px;
+}
+
+.founder h3{
+font-size:30px;
+margin-bottom:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+color:#cbd5e1;
+}
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.05);
+background:#050d17;
+color:#94a3b8;
+}
+
+.glow{
+position:absolute;
+width:500px;
+height:500px;
+background:#00A8FF;
+filter:blur(250px);
+opacity:.15;
+border-radius:50%;
+}
+
+.glow1{
+top:-100px;
+left:-100px;
+}
+
+.glow2{
+bottom:-100px;
+right:-100px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.section-title{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<header>
+
+<div class="logo">
+SEA AUTOMATION
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#fitur">Fitur</a>
+<a href="#cara-kerja">Cara Kerja</a>
+<a href="#tentang">Tentang</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>
+SEA <span>AUTOMATION</span>
+</h1>
+
+<p>
+Sistem AI WhatsApp Automation yang membantu bisnis membalas pelanggan,
+menjawab pertanyaan otomatis, melakukan follow up lead,
+dan meningkatkan peluang closing selama 24 jam tanpa henti.
+</p>
+
+<div class="hero-buttons">
+<a href="#kontak" class="btn">Hubungi Kami</a>
+<a href="#fitur" class="btn btn-outline">Pelajari Lebih Lanjut</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="fitur">
+
+<h2 class="section-title">
+Fitur Utama
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>AI Chatbot</h3>
+<p>
+Menjawab pelanggan secara otomatis menggunakan kecerdasan buatan.
+</p>
+</div>
+
+<div class="card">
+<h3>WhatsApp Automation</h3>
+<p>
+Mengelola komunikasi pelanggan tanpa harus online 24 jam.
+</p>
+</div>
+
+<div class="card">
+<h3>Lead Follow Up</h3>
+<p>
+Menghubungi kembali calon pelanggan secara otomatis.
+</p>
+</div>
+
+<div class="card">
+<h3>Property Assistant</h3>
+<p>
+Dirancang untuk membantu agen dan perusahaan properti.
+</p>
+</div>
+
+<div class="card">
+<h3>FAQ Automation</h3>
+<p>
+Menjawab pertanyaan yang sering ditanyakan pelanggan.
+</p>
+</div>
+
+<div class="card">
+<h3>Human Handover</h3>
+<p>
+Mengalihkan percakapan ke admin manusia jika diperlukan.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="cara-kerja">
+
+<h2 class="section-title">
+Cara Kerja
+</h2>
+
+<div class="steps">
+
+<div class="step">
+<div class="number">01</div>
+<h3>Client Terhubung</h3>
+<p>Client menghubungkan WhatsApp ke sistem.</p>
+</div>
+
+<div class="step">
+<div class="number">02</div>
+<h3>AI Memproses</h3>
+<p>Pesan masuk dianalisis oleh AI.</p>
+</div>
+
+<div class="step">
+<div class="number">03</div>
+<h3>Auto Response</h3>
+<p>Sistem menjawab pelanggan secara otomatis.</p>
+</div>
+
+<div class="step">
+<div class="number">04</div>
+<h3>Closing Lead</h3>
+<p>Lead difollow up untuk meningkatkan peluang penjualan.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="tentang">
+
+<h2 class="section-title">
+Tentang SEA AUTOMATION
+</h2>
+
+<div class="about">
+
+<p>
+SEA AUTOMATION merupakan perusahaan teknologi yang berfokus pada
+pengembangan sistem automasi WhatsApp berbasis AI.
+Misi kami adalah membantu bisnis merespon pelanggan lebih cepat,
+lebih efisien, dan lebih konsisten melalui teknologi otomatisasi modern.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Founder
+</h2>
+
+<div class="founder">
+
+<img src="founder.jpeg" alt="Founder">
+
+<h3>Ilham Ham</h3>
+
+<p>
+Founder & CEO SEA AUTOMATION
+</p>
+
+<br>
+
+<p>
+Membangun sistem chatbot dan automasi berbasis AI untuk membantu
+bisnis berkembang melalui teknologi yang lebih cerdas dan efisien.
+</p>
+
+</div>
+
+</section>
+
+<section id="kontak">
+
+<h2 class="section-title">
+Kontak
+</h2>
+
+<div class="contact">
+
+<p>WhatsApp : +6281228065882</p>
+<p>Email : seaautomation2030@gmail.com</p>
+<p>Instagram : @seaautomation2026</p>
+<p>TikTok : @seaautomation2026</p>
+<p>Facebook : SEA AUTOMATION</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 SEA AUTOMATION. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
